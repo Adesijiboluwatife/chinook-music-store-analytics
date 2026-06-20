@@ -13,7 +13,6 @@ This repository contains a production-ready SQL script designed to solve complex
 
 ### 1. Advanced Windowing: Track Catalog Depth Analysis
 Instead of collapsing structural records with a standard grouping check, a window-driven ranking partitioning structure was built to identify catalog depth:
-```sql
 DENSE_RANK() OVER (PARTITION BY t.GenreId ORDER BY t.Milliseconds DESC)
 usiness Impact: Permitted store management to systematically target underutilized track inventory across secondary genres for curated recommendation pathways without fracturing table rows.
 
